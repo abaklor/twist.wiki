@@ -7,3 +7,5 @@ Let's try our hand at a table
 | Specialized | Diverge | Gravel/Endurance | Silver |
 | Lotus | Competition | Classic Racing | Blue |
  
+
+![Pride and Prose](https://github.com/abaklor/twist/blob/main/JaneAustenQuote.png)
